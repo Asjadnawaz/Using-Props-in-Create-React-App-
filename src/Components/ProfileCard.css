@@ -1,0 +1,26 @@
+.main-div {
+    font-size: larger;
+    font-weight: 500;
+    height: 240px;
+    width: 270px;
+    border-radius: 20px;
+    flex: content;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0 ,0.5);
+}
+
+.avatar{
+    font-size: 110px;
+    text-align: center;
+    flex: content;
+    justify-content: center;
+    align-items: center;
+    margin-left: 120px;
+    margin-top: 40px;
+}
+.name {
+    margin-bottom: -20px;
+    margin-top: -25px;
+}
